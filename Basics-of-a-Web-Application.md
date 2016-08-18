@@ -1,0 +1,1 @@
+A Web Application is unlike a standard Windows Application. Web Applications **hosted on a Web Server** and accessed via a Web Browser application on a client machine. The communication between a Web Server and Web Browser is happening through **HTTP service**.
