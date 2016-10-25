@@ -28,3 +28,13 @@ foreach (DataRow dr in ds.Tables[0].Rows)
     
 }
 ````
+
+## Example with Stored Procedure
+
+````
+SqlDataAdapter adapter = new SqlDataAdapter("Procedure_Name",connection);
+            adapter.SelectCommand.CommandType = CommandType.StoredProcedure;
+            adapter.SelectCommand.Parameters.Add("@Contactid", SqlDbType.Int).Value = 123;
+            DataSet ds = new DataSet();
+            adapter.Fill(ds);
+````
