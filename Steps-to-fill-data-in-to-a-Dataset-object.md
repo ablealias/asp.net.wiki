@@ -21,7 +21,7 @@ adapter.Fill(ds);
 connection.Close(); 
 ````
 
-* if you want to go through the dataset data, just put  
+* if you want to go through the dataset data, just put `foreach` loop through the dataset table rows,
 ````
 foreach (DataRow dr in ds.Tables[0].Rows)
 {
