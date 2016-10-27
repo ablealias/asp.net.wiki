@@ -15,3 +15,8 @@ A reference type contains **_a pointer to another memory location that holds the
 * Delegates
 
 A class is a reference type.
+
+## Object Type
+Holds addresses that refer to objects. You can assign any reference type (string, array, class, or interface) to an Object variable. An Object variable can also refer to data of any value type (numeric, Boolean, Char, Date, structure, or enumeration).
+
+You can find out whether an Object variable is acting as a reference type or a value type by passing it to the **IsReference** method in the Information class of the Microsoft.VisualBasic namespace. `Information.IsReference` returns `True `if the content of the Object variable represents a `reference type`.
