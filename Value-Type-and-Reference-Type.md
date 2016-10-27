@@ -14,4 +14,4 @@ A reference type contains **_a pointer to another memory location that holds the
 * Class types, such as Form
 * Delegates
 
-_A class is a reference type. _
+A class is a reference type.
