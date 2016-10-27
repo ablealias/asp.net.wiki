@@ -7,7 +7,7 @@ String is **immutable**. Immutable means once we create string object we cannot 
 * String belongs to System namespace
 
 ## String Builder
-String builder is **mutable** it means once we create string builder object we can perform any operation like insert, replace or append `without creating new instance for every time`.
+String builder is **mutable** it means once we create string builder object we can perform any operation like `insert`, `replace` or `append` `without creating new instance for every time`.
 
 * It’s mutable
 * Performance wise stringbuilder is high because it will use same instance of object to perform any action
