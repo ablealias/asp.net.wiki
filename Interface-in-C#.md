@@ -20,7 +20,7 @@ class ImplementationClass : ISampleInterface
     static void Main()
     {
         // Declare an interface instance.
-        ISampleInterface obj = new ImplementationClass();
+       ** ISampleInterface obj = new ImplementationClass();**
 
         // Call the member.
         obj.SampleMethod();
