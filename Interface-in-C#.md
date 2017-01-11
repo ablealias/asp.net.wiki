@@ -114,3 +114,4 @@ An interface has the following properties:
 * Interfaces can contain events, indexers, methods, and properties.
 * Interfaces contain no implementation of methods.
 * A class or struct can implement multiple interfaces. A class can inherit a base class and also implement one or more interfaces.
+* In the interface no accessibility modifiers are allowed, they all must be public.
