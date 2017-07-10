@@ -27,7 +27,7 @@
 3. The queue confirms the receipt
 4. Queue forwards message to all subscribers 
 
-**Public and Private MSMQ**
+### Public and Private MSMQ
 
 Public: 
 1. Published in Active Directory
@@ -38,4 +38,3 @@ Private:
 1. Not integrated with AD
 2. But still available for public use
 3. Security features not available. 
-
