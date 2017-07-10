@@ -41,9 +41,16 @@ Private:
 
 ### Private Queue Addresses
 
-Path:
+**PATH**
+
 `{machine}\private$\{queueName}`
 
 example for local machine: `.\private$\unsubscribe`
 
 example for remote machine: `SC-MQ-01\private$\unsubscribe`
+
+**DIRECT**
+
+`DIRECT={protocol}:{address}\private$\{queueName}`
+
+Exmaple: `DIRECT=TCP:192.168.2.140\private$\unsubscribe`
