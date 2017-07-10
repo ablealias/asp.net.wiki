@@ -38,3 +38,12 @@ Private:
 1. Not integrated with AD
 2. But still available for public use
 3. Security features not available. 
+
+### Private Queue Addresses
+
+Path:
+`{machine}\private$\{queueName}`
+
+example for local machine: `.\private$\unsubscribe`
+
+example for remote machine: `SC-MQ-01\private$\unsubscribe`
