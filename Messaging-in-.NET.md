@@ -1,5 +1,7 @@
 **Message Queues** - The asynchronous communication which decouples the components of an application.
 
+**MSMQ** -  MSMQ is message queuing for Windows, and it's available on the Desktop and Server editions. MSMQ can work in isolation on individual machines or it can take advantage of features in **_Active Directory_** to provide security so accessing can be locked down to certain accounts or user groups and discoverability. So, queues can be published to Active Directory, and clients can search for them without needing to know the actual host address. MSMQ is a well-specified messaging system, which supports the patterns _Fire-and-Forget, Request-Respose and Publish-Subscribe_, and it has more advanced functionality.   
+
 **Messaging Patterns** - **_Fire-and-Forget, Request-Response, Publish-Subscribe_**
 
 **Fire-and-Forget**
