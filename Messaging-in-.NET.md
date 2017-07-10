@@ -1,5 +1,3 @@
-# Messaging in .Net
-
 **Message Queues** - The asynchronous communication which decouples the components of an application.
 
 **Messaging Patterns** - **_Fire-and-Forget, Request-Response, Publish-Subscribe_**
