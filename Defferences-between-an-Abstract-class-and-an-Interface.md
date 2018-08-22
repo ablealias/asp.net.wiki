@@ -3,4 +3,4 @@
 * When inheriting an abstract class, a concrete child class **`must define the abstract methods`**, whereas an abstract class can extend another abstract class and abstract methods from the parent class don't have to be defined.
 * Similarly, an interface extending another interface is not responsible for implementing methods from the parent interface. This is because interfaces cannot define any implementation.
 * A child class can only extend a single class (abstract or concrete), whereas an interface can extend or **`a class can implement multiple other interfaces`**.
-*A child class can define abstract methods with the same or less restrictive visibility, whereas a class implementing an interface must define the methods with the exact same visibility (public).
+* A child class can define abstract methods with the same or less restrictive visibility, whereas a class implementing an interface must define the methods with the exact same visibility (public).
