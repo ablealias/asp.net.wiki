@@ -21,3 +21,4 @@ A non-static class can contain static methods, fields, properties, or events. Th
         }
     }
 ````
+_**Static members are stored in a special area inside the heap called High Frequency Heap**_. Static members of non-static classes are also stored in the heap and shared across all the instances of the class. So the changes done by one instance will be reflected in all the other instances.
