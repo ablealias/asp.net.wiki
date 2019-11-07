@@ -7,6 +7,8 @@ A data type is a value type if it **_holds the data within its own memory alloca
 * All structures, even if their members are reference types
 * Enumerations
 
+**A Value Type stores its contents in memory allocated on the stack. **
+
 ## Reference Types
 A reference type contains **_a pointer to another memory location that holds the data_**. Reference types include the following:
 * String
@@ -14,7 +16,10 @@ A reference type contains **_a pointer to another memory location that holds the
 * Class types, such as Form
 * Delegates
 
-A class is a reference type.
+A class is a reference type. 
+**Reference Type variables are stored in a different area of memory called the heap. **
+
+Stack is used for static memory allocation and Heap for dynamic memory allocation, both stored in the computer's RAM.
 
 ## NULL
 **Reference types have null value by default**, when they are not initialized. For example, a string variable (or any other variable of reference type datatype) without a value assigned to it. In this case, it has a null value, meaning it doesn't point to any other memory location, because it has no value yet.
