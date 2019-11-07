@@ -16,6 +16,11 @@ A reference type contains **_a pointer to another memory location that holds the
 
 A class is a reference type.
 
+## NULL
+**Reference types have null value by default**, when they are not initialized. For example, a string variable (or any other variable of reference type datatype) without a value assigned to it. In this case, it has a null value, meaning it doesn't point to any other memory location, because it has no value yet.
+
+A **value type variable cannot be null because it holds a value not a memory address**. However, value type variables must be assigned some value before use.
+
 ## Object Type
 Holds addresses that refer to objects. You can assign any reference type (string, array, class, or interface) to an Object variable. An Object variable can also refer to data of any value type (numeric, Boolean, Char, Date, structure, or enumeration).
 
